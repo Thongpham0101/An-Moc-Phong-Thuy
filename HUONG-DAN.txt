@@ -1,0 +1,56 @@
+Thống Phạm
+Hướng dẫn sử dụng và đưa website lên GitHub Pages
+
+Mở trên máy tính
+1. Nhấp phải tệp ZIP rồi chọn Extract All để giải nén.
+2. Mở thư mục vừa giải nén. Nhấp đúp index.html để chạy bằng Chrome hoặc Edge.
+3. Nếu muốn chỉnh sửa, trong VS Code chọn File → Open Folder rồi chọn thư mục có index.html.
+   Các tệp, hình và phông chữ đã được đóng gói sẵn. Bạn không cần cài Node.js.
+
+Đăng lên GitHub Pages bằng VS Code
+1. Cài Git từ https://git-scm.com/install/windows rồi mở lại VS Code. Đăng nhập GitHub.
+2. Mở đúng thư mục vừa giải nén. Nhấn Ctrl + Shift + G, chọn Initialize Repository.
+3. Trong Source Control, chọn dấu + bên nhóm Changes sau khi kiểm tra các tệp.
+   Gõ "Đăng website Thống Phạm" ở Message và bấm Commit.
+4. Nhấn Ctrl + Shift + P, chạy Publish to GitHub. Chọn tên kho, chẳng hạn an-moc,
+   và chọn Publish to GitHub public repository nếu muốn dùng GitHub Free.
+   Kho Public công khai mã nguồn. Chỉ đưa lên những tệp bạn muốn chia sẻ.
+5. Mở kho trên GitHub. Kiểm tra index.html phải nằm ngay ngoài cùng, cùng cấp với
+   thư mục assets, thư mục fonts, các tệp .js và style.css. Giữ nguyên hai thư mục.
+6. Mở Settings của kho → Pages. Tại Source, chọn Deploy from a branch.
+   Chọn nhánh chứa mã, thường là main, chọn / (root) rồi bấm Save.
+7. Để trống Custom domain. Chờ xuất bản, có thể mất tới 10 phút.
+   Quay lại Settings → Pages, bấm Visit site rồi sao chép link để mở trên điện thoại.
+   Địa chỉ dự án có dạng https://TEN-TAI-KHOAN.github.io/an-moc/
+8. Khi chỉnh sửa, lưu tệp và vào Source Control → Stage Changes → Commit → Push.
+   Nếu giữ nguyên tên kho và địa chỉ, bạn có thể dùng lại link cũ.
+
+Nếu đã có kho GitHub
+Chọn Add file → Upload files trong kho. Kéo toàn bộ nội dung đã giải nén vào đó
+và bấm Commit changes. Kiểm tra lại từ bước 5. Không tải nguyên file ZIP lên Pages.
+Tránh ghi đè lên một website khác khi chọn kho.
+
+Các tệp chính
+- index.html chứa tên, mô tả trang và thanh điều hướng.
+- style.css chứa màu sắc, kích thước và giao diện điện thoại.
+- app.js chứa biểu mẫu, kết quả, lịch tháng và các bài trong Cẩm nang.
+- phong-thuy.js chứa các bảng tra, quy tắc tính và kiểm tra ngày.
+- giao-dien.js vẽ hình la bàn và các biểu tượng.
+- am-lich.min.js là thư viện lịch Việt Nam. Giữ lại LICENCES.txt và giấy phép trong fonts.
+- assets chứa hình nền, minh họa và biểu tượng Thống Phạm.
+
+Cách tra cứu
+- Bản mệnh nhận ngày âm hoặc ngày dương. Tuổi đổi vào mùng 1 Tết âm lịch.
+- Hướng nhà nhận năm sinh âm lịch và số độ do bạn đo rồi nhập. La bàn chỉ mô phỏng.
+- Hợp tuổi cho phép dùng hai loại lịch khác nhau cho hai người.
+- Lịch âm cho phép tìm ngày, đổi hai chiều và tra tháng nhuận từ 1900 đến 2100.
+- Lưu kết quả ghi thông tin tại trình duyệt bạn dùng. Kết quả không đồng bộ giữa
+  các máy hay các địa chỉ web khác nhau. Xóa dữ liệu trang sẽ xóa danh sách đã lưu.
+- Dùng In / PDF rồi chọn Save as PDF nếu trình duyệt hỗ trợ để giữ bản riêng.
+- Phong thủy là một cách tham khảo văn hóa dân gian. Đọc mục Nguồn & cách tính
+  ở cuối trang để biết các quy ước.
+
+Tài liệu chính thức
+https://code.visualstudio.com/docs/sourcecontrol/repos-remotes
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site

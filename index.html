@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17483e">
+<title>Tra cứu phong thủy Việt</title>
+<meta name="description" content="Đổi lịch âm dương Việt Nam, xem ngũ hành nạp âm, cung phi, màu sắc, hướng nhà và đối chiếu tuổi theo phong thủy truyền thống.">
+<link rel="icon" href="./assets/an-moc.svg">
+<link rel="stylesheet" href="./fonts/font.css">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./am-lich.min.js"></script>
+<script defer src="./phong-thuy.js"></script>
+<script defer src="./giao-dien.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap navrow">
+    <a class="brand" href="#ban-menh"><img src="./assets/an-moc.svg" width="46" height="46" alt="">Thống Phạm</a>
+    <nav id="menu" aria-label="Điều hướng chính">
+      <a href="#ban-menh">Bản mệnh</a><a href="#huong-nha">Hướng nhà</a><a href="#hop-tuoi">Hợp tuổi</a><a href="#lich-am">Lịch âm</a><a href="#cam-nang">Cẩm nang</a>
+    </nav>
+    <div class="navright">
+      <button class="saved" data-act="saved"><span data-icon="bookmark"></span>Đã lưu<span id="count"></span></button>
+      <button class="menuBtn" aria-label="Mở danh mục" aria-controls="menu" aria-expanded="false" data-act="menu"><span data-icon="menu"></span></button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<noscript>Hãy bật JavaScript để dùng các công cụ tra cứu của Thống Phạm.</noscript>
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="#ban-menh"><img src="./assets/an-moc.svg" width="34" height="34" alt="">Thống Phạm</a>
+    <p>Nội dung mang tính tham khảo văn hóa dân gian. Các diễn giải phong thủy không dự đoán tương lai.</p></div>
+    <button class="quiet" data-act="about">Nguồn &amp; cách tính</button>
+  </div>
+</footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
